@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0017/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 化書
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:19:44.512803'
+  source:
+    repository: kanripo
+    path: KR3j0017/KR3j0017_000.txt
+hash: sha256:919e1d9d2cc6d6279f4cc1dd3587a7f7f44b25e2c8b76ccefe2e8e19e26b9dd6
